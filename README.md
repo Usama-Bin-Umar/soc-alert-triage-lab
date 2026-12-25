@@ -1,8 +1,8 @@
-\# SOC Alert Triage Lab
+# SOC Alert Triage Lab
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -10,43 +10,43 @@ A hands-on Security Operations Center (SOC) alert triage project built with Pyth
 
 
 
-\## Project Objectives
+## Project Objectives
 
 
 
-\- Analyze simulated Windows security events.
+- Analyze simulated Windows security events.
 
-\- Detect repeated failed login attempts.
+- Detect repeated failed login attempts.
 
-\- Identify successful logins following repeated failures.
+- Identify successful logins following repeated failures.
 
-\- Detect special privilege assignments.
+- Detect special privilege assignments.
 
-\- Classify alerts by severity.
+- Classify alerts by severity.
 
-\- Generate an investigation report for SOC analyst review.
+- Generate an investigation report for SOC analyst review.
 
-\- Validate detection logic using automated unit tests.
-
-
-
-\## Technologies Used
+- Validate detection logic using automated unit tests.
 
 
 
-\- Python 3.14
-
-\- CSV log analysis
-
-\- Python unittest
-
-\- PowerShell
-
-\- Windows 11
+## Technologies Used
 
 
 
-\## Detection Rules
+- Python 3.14
+
+- CSV log analysis
+
+- Python unittest
+
+- PowerShell
+
+- Windows 11
+
+
+
+## Detection Rules
 
 
 
@@ -62,7 +62,7 @@ A hands-on Security Operations Center (SOC) alert triage project built with Pyth
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -102,7 +102,7 @@ soc-alert-triage-lab/
 
 
 
-\## Lab Results
+## Lab Results
 
 
 
@@ -124,7 +124,7 @@ The analyzer processed 11 simulated Windows authentication events and generated 
 
 
 
-\### Key Investigation Finding
+### Key Investigation Finding
 
 
 
@@ -144,7 +144,7 @@ A separate MEDIUM alert identified a special privilege assignment for the simula
 
 
 
-\## Testing
+## Testing
 
 
 
@@ -180,7 +180,7 @@ py -3.14 -m unittest discover -s tests -v
 
 
 
-\## Run the Analyzer
+## Run the Analyzer
 
 
 
@@ -232,11 +232,11 @@ Automated alerts indicate suspicious patterns, not confirmed malicious activity.
 
 
 
-\## Author
+## Author
 
 
 
-\*\*Muhammad Usama Bin Umar\*\*
+*\*Muhammad Usama Bin Umar\*\*
 
 
 
