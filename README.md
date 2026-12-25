@@ -244,7 +244,7 @@ Cybersecurity Professional | SOC L1 Analyst | SIEM \& SOAR Operations | Threat I
 
 
 
-GitHub: https://github.com/Usama-HealthInformatics
+GitHub: https://github.com/Usama-Bin-Umar
 
 
 
